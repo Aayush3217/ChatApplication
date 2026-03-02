@@ -1,6 +1,7 @@
 package com.chat.chatapplicationbackend.controllers;
 
 import com.chat.chatapplicationbackend.Enum.MessageStatus;
+import com.chat.chatapplicationbackend.config.AppConstant;
 import com.chat.chatapplicationbackend.entities.Message;
 import com.chat.chatapplicationbackend.entities.Room;
 import com.chat.chatapplicationbackend.payload.MessageRequest;
@@ -16,7 +17,7 @@ import java.time.LocalDateTime;
 import java.util.Map;
 
 @Controller
-@CrossOrigin("http://localhost:5173")
+@CrossOrigin(AppConstant.FRONT_END_BASE_URL)
 public class ChatController {
 
     private RoomRepository roomRepository;

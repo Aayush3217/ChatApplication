@@ -1,5 +1,6 @@
 package com.chat.chatapplicationbackend.controllers;
 
+import com.chat.chatapplicationbackend.config.AppConstant;
 import com.chat.chatapplicationbackend.entities.Message;
 import com.chat.chatapplicationbackend.entities.Room;
 import com.chat.chatapplicationbackend.service.RoomService;
@@ -11,7 +12,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/v1/rooms")
-@CrossOrigin("http://localhost:5173")
+@CrossOrigin(AppConstant.FRONT_END_BASE_URL)
 public class RoomController {
 
     private RoomService roomService;
